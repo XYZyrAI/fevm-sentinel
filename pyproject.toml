@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fevm-sentinel"
+version = "0.1.0"
+description = "Complementary FEVM Differential Fuzzing & Invariant Testing Harness for Solstice, USDFC, and Filecoin Pay"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
